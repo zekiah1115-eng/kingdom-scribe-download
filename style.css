@@ -27,3 +27,5 @@ footer{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--mut);fon
 @media(max-width:820px){.row,.row:nth-child(even){grid-template-columns:1fr;gap:22px;padding:34px 0}.row:nth-child(even)>div{order:0}.row h2{font-size:31px}.three{grid-template-columns:1fr}.sheet{padding:28px 22px}.doc h1{font-size:36px}.hero{padding:34px 0 28px}nav{gap:16px}.logo b{font-size:20px}}
 @media(max-width:460px){.logo b{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.hero .go{margin:4px}
